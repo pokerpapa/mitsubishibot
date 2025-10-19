@@ -1,0 +1,23 @@
+# venv / кеши
+.venv/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# env/секреты
+.env
+*.env
+
+# логи и БД
+*.log
+logs/
+bot.log
+database.sqlite3
+*.sqlite3
+
+# системные
+.DS_Store
+Thumbs.db
